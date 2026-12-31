@@ -1,7 +1,7 @@
 {
   "slug": "daucus-carota",
   "root_kind": "eco-intent",
-  "local_path": "C:\\github\\eco-intent\\daucus-carota",
+  "local_path": "<workspace>\eco-intent\\daucus-carota",
   "target_github_repo": "https://github.com/intenteco/daucus-carota",
   "family_id": "flora_groundcover_herb",
   "batch_wave": "Wave 1 — IntentEco Groundcover & Catalog Taxa Completion",
