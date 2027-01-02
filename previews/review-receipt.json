@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 589120,
-    "path": "\\\\?\\C:\\github\\eco-intent\\daucus-carota\\dist\\daucus-carota-pbr.10d",
+    "path": "daucus-carota/dist/daucus-carota-pbr.10d",
     "sha256": "69f4ab7776559036f5057489bd91b77dcca7cde9de32a4e81954645f563434c2"
   },
   "textures": {
     "asset_key": "outputs/daucus-carota-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\daucus-carota\\dist\\daucus-carota.hmc",
+    "hmc_path": "daucus-carota/dist/daucus-carota.hmc",
     "hmc_sha256": "a5a57c3de9fc62801deb1c667ce4f3cdf5b70bfd344525140785ded22d3aebc1",
     "requested": 0,
     "resident": 0
